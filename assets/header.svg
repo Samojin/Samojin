@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Samojin, web developer at Hupsite">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#8399FA" opacity=".18"/></pattern>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+  <linearGradient id="lijn" x1="0" x2="1"><stop offset="0" stop-color="#4B3BEF" stop-opacity="0"/><stop offset=".5" stop-color="#FF8A80"/><stop offset="1" stop-color="#4B3BEF" stop-opacity="0"/></linearGradient>
+  <linearGradient id="naam" x1="0" x2="1"><stop offset="0" stop-color="#F6F7FB"/><stop offset=".55" stop-color="#E2DCFF"/><stop offset="1" stop-color="#8399FA"/></linearGradient>
+  <clipPath id="kader"><rect width="1200" height="400" rx="22"/></clipPath>
+  <clipPath id="naamClip"><rect x="360" y="96" width="820" height="140">
+    <animate attributeName="width" from="0" to="820" dur="1.1s" fill="freeze" keySplines=".22 1 .36 1" calcMode="spline" keyTimes="0;1"/>
+  </rect></clipPath>
+</defs>
+<style>
+  .blob1{animation:z1 14s ease-in-out infinite alternate}
+  .blob2{animation:z2 18s ease-in-out infinite alternate}
+  .blob3{animation:z1 22s ease-in-out infinite alternate-reverse}
+  .merk{transform-origin:192px 200px;animation:zweef 6s ease-in-out infinite}
+  .ring{transform-origin:192px 200px;animation:draai 40s linear infinite}
+  .ring2{transform-origin:192px 200px;animation:draai 26s linear infinite reverse}
+  .glans{animation:glans 6s linear infinite}
+  .label{animation:in .8s .3s both}
+  @keyframes z1{to{transform:translate(160px,60px) scale(1.15)}}
+  @keyframes z2{to{transform:translate(-200px,-40px) scale(.85)}}
+  @keyframes zweef{50%{transform:translateY(-10px) rotate(-2deg)}}
+  @keyframes draai{to{transform:rotate(360deg)}}
+  @keyframes glans{from{transform:translateX(-1200px)}to{transform:translateX(1200px)}}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#kader)">
+  <rect width="1200" height="400" fill="#06091D"/>
+  <g filter="url(#blur)">
+    <circle class="blob1" cx="260" cy="120" r="190" fill="#4B3BEF" opacity=".4"/>
+    <circle class="blob2" cx="1050" cy="330" r="170" fill="#FF8A80" opacity=".28"/>
+    <circle class="blob3" cx="760" cy="40" r="140" fill="#8399FA" opacity=".25"/>
+  </g>
+  <rect width="1200" height="400" fill="url(#dots)"/>
+
+  <g class="ring"><circle cx="192" cy="200" r="138" fill="none" stroke="#8399FA" stroke-opacity=".25" stroke-dasharray="2 10"/>
+    <circle cx="192" cy="62" r="5" fill="#FF8A80"/></g>
+  <g class="ring2"><circle cx="192" cy="200" r="162" fill="none" stroke="#4B3BEF" stroke-opacity=".35" stroke-dasharray="60 18 4 18"/>
+    <circle cx="354" cy="200" r="4" fill="#E2DCFF"/></g>
+  <g class="merk"><svg x="82" y="102" width="220" height="196" viewBox="140 60 280 250"><defs><linearGradient id="gl" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#4A5170"/><stop offset=".45" stop-color="#1D2235"/><stop offset="1" stop-color="#06091D"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#E2DCFF"/><stop offset=".5" stop-color="#ABB6FB"/><stop offset="1" stop-color="#8399FA"/></linearGradient>
+<linearGradient id="gb" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#121854"/><stop offset=".6" stop-color="#3A4093"/><stop offset="1" stop-color="#5B4BFF"/></linearGradient>
+<linearGradient id="gf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7A62F0"/><stop offset=".5" stop-color="#4B3BEF"/><stop offset="1" stop-color="#292CA7"/></linearGradient></defs><path d="M154.6 249.7 L154.6 133.2 C154.6 121.2 159.7 113.2 170.7 106.8 L226.9 75.0 C240.2 67.5 253.5 74.8 253.5 89.0 L253.5 210.0 L207 277 C180 298 154.6 276 154.6 249.7 Z" fill="url(#gl)"/><path d="M306.5 229 L306.5 131.4 C306.5 119.2 312.0 111.5 322.2 105.7 L377.6 75.0 C391.3 67.5 404.6 74.7 404.6 89.5 L404.6 240 C404.6 252 399.2 261 388.8 266.7 L334.1 294.8 C320.4 302 306.5 295.4 306.5 279.5 Z" fill="url(#gr)"/><path d="M158.5 253.5 C158.5 237.5 172.4 225.0 190.0 214.2 L253.1 173.7 C273.8 160.9 289.4 154.3 306.5 153.1 L306.5 228.2 L212.9 279.2 C190.5 291.8 175.7 288.4 164.5 275.2 C160.4 269.2 158.2 261.0 158.5 253.5 Z" fill="url(#gb)"/><path d="M306.5 153.1 C331.7 150.7 351.4 157.4 371.0 170.3 C391.8 184.0 404.6 203.4 404.6 223.0 L404.6 242.0 C404.6 254.1 399.4 262.1 388.8 267.8 L334.1 295.1 C320.2 302.0 306.5 296.1 306.5 279.0 Z" fill="url(#gf)"/></svg></g>
+
+  <text class="label" x="372" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" letter-spacing="5" fill="#FF8A80">WEB DEVELOPER · HUPSITE.NL</text>
+  <g clip-path="url(#naamClip)">
+    <text x="366" y="198" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="112" letter-spacing="-4" fill="#F6F7FB">Samojin</text>
+  </g>
+  
+  <clipPath id="t0"><rect x="372" y="256" height="41.6" width="0">
+    <animate attributeName="width" dur="20s" repeatCount="indefinite" calcMode="discrete" values="0;0;15.65;31.3;46.95;62.6;78.25;93.9;109.55;125.2;140.85;156.5;172.15;187.8;203.45000000000002;219.1;234.75;250.4;266.05;281.7;297.35;353;0;0" keyTimes="0;0.01;0.0125;0.015;0.0174;0.0199;0.0224;0.0249;0.0273;0.0298;0.0323;0.0348;0.0372;0.0397;0.0422;0.0447;0.0471;0.0496;0.0521;0.0546;0.057;0.0595;0.3183;1"/>
+  </rect></clipPath>
+  <text x="372" y="282" clip-path="url(#t0)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="26" fill="#8399FA">&gt; TypeScript and PHP</text>
+  <rect y="259.9" width="14.3" height="26" fill="#FF8A80" opacity="0">
+    <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="discrete" values="372;372;387.65;403.3;418.95;434.6;450.25;465.9;481.55;497.2;512.85;528.5;544.15;559.8;575.45;591.1;606.75;622.4;638.05;653.7;669.35;685;372;372" keyTimes="0;0.01;0.0125;0.015;0.0174;0.0199;0.0224;0.0249;0.0273;0.0298;0.0323;0.0348;0.0372;0.0397;0.0422;0.0447;0.0471;0.0496;0.0521;0.0546;0.057;0.0595;0.3183;1"/>
+    <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.01;0.3178;0.3183;1"/>
+  </rect>
+  <clipPath id="t1"><rect x="372" y="256" height="41.6" width="0">
+    <animate attributeName="width" dur="20s" repeatCount="indefinite" calcMode="discrete" values="0;0;15.65;31.3;46.95;62.6;78.25;93.9;109.55;125.2;140.85;156.5;172.15;187.8;203.45000000000002;219.1;234.75;250.4;266.05;281.7;297.35;313;328.65000000000003;344.3;359.95;375.6;391.25;406.90000000000003;422.55;438.2;493.85;0;0" keyTimes="0;0.3433;0.3459;0.3485;0.351;0.3536;0.3561;0.3587;0.3613;0.3638;0.3664;0.3689;0.3715;0.3741;0.3766;0.3792;0.3817;0.3843;0.3869;0.3894;0.392;0.3945;0.3971;0.3997;0.4022;0.4048;0.4073;0.4099;0.4125;0.415;0.4176;0.6517;1"/>
+  </rect></clipPath>
+  <text x="372" y="282" clip-path="url(#t1)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="26" fill="#8399FA">&gt; Astro on Cloudflare Workers</text>
+  <rect y="259.9" width="14.3" height="26" fill="#FF8A80" opacity="0">
+    <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="discrete" values="372;372;387.65;403.3;418.95;434.6;450.25;465.9;481.55;497.2;512.85;528.5;544.15;559.8;575.45;591.1;606.75;622.4;638.05;653.7;669.35;685;700.6500000000001;716.3;731.95;747.6;763.25;778.9000000000001;794.55;810.2;825.85;372;372" keyTimes="0;0.3433;0.3459;0.3485;0.351;0.3536;0.3561;0.3587;0.3613;0.3638;0.3664;0.3689;0.3715;0.3741;0.3766;0.3792;0.3817;0.3843;0.3869;0.3894;0.392;0.3945;0.3971;0.3997;0.4022;0.4048;0.4073;0.4099;0.4125;0.415;0.4176;0.6517;1"/>
+    <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.3433;0.6512;0.6517;1"/>
+  </rect>
+  <clipPath id="t2"><rect x="372" y="256" height="41.6" width="0">
+    <animate attributeName="width" dur="20s" repeatCount="indefinite" calcMode="discrete" values="0;0;15.65;31.3;46.95;62.6;78.25;93.9;109.55;125.2;140.85;156.5;172.15;187.8;203.45000000000002;219.1;234.75;250.4;266.05;281.7;297.35;313;328.65000000000003;384.3;0;0" keyTimes="0;0.6767;0.6792;0.6817;0.6842;0.6867;0.6892;0.6917;0.6942;0.6967;0.6992;0.7017;0.7042;0.7067;0.7092;0.7117;0.7142;0.7167;0.7192;0.7217;0.7242;0.7267;0.7292;0.7317;0.985;1"/>
+  </rect></clipPath>
+  <text x="372" y="282" clip-path="url(#t2)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="26" fill="#8399FA">&gt; Symfony and Doctrine</text>
+  <rect y="259.9" width="14.3" height="26" fill="#FF8A80" opacity="0">
+    <animate attributeName="x" dur="20s" repeatCount="indefinite" calcMode="discrete" values="372;372;387.65;403.3;418.95;434.6;450.25;465.9;481.55;497.2;512.85;528.5;544.15;559.8;575.45;591.1;606.75;622.4;638.05;653.7;669.35;685;700.6500000000001;716.3;372;372" keyTimes="0;0.6767;0.6792;0.6817;0.6842;0.6867;0.6892;0.6917;0.6942;0.6967;0.6992;0.7017;0.7042;0.7067;0.7092;0.7117;0.7142;0.7167;0.7192;0.7217;0.7242;0.7267;0.7292;0.7317;0.985;1"/>
+    <animate attributeName="opacity" dur="20s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;0;0" keyTimes="0;0.6767;0.9845;0.985;1"/>
+  </rect>
+  <text x="372" y="338" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="18" fill="#9AA3C7">Websites for small businesses at <tspan fill="#F6F7FB" font-weight="700">hupsite.nl</tspan></text>
+
+  <rect x="0" y="397" width="1200" height="3" fill="#4B3BEF" opacity=".5"/>
+  <rect class="glans" x="0" y="397" width="600" height="3" fill="url(#lijn)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="399" rx="22" fill="none" stroke="#8399FA" stroke-opacity=".2"/>
+</svg>

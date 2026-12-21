@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Tools: Astro, TypeScript, Tailwind, Cloudflare, PHP, Symfony and more">
+<style>.pil{animation:d 4s ease-in-out infinite}@keyframes d{50%{transform:translateY(-6px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g class="pil" style="animation-delay:0s">
+      <rect x="116.39999999999998" y="30" width="118" height="54" rx="27" fill="#06091D" stroke="#FF5D01" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="142.39999999999998" cy="57" r="6" fill="#FF5D01"/>
+      <text x="158.39999999999998" y="64" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#F6F7FB">Astro</text></g><g class="pil" style="animation-delay:0.35s">
+      <rect x="250.39999999999998" y="30" width="176" height="54" rx="27" fill="#06091D" stroke="#3178C6" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="276.4" cy="57" r="6" fill="#3178C6"/>
+      <text x="292.4" y="64" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#F6F7FB">TypeScript</text></g><g class="pil" style="animation-delay:0.7s">
+      <rect x="442.4" y="30" width="199.2" height="54" rx="27" fill="#06091D" stroke="#38BDF8" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="468.4" cy="57" r="6" fill="#38BDF8"/>
+      <text x="484.4" y="64" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#F6F7FB">Tailwind CSS</text></g><g class="pil" style="animation-delay:1.05s">
+      <rect x="657.5999999999999" y="30" width="268.79999999999995" height="54" rx="27" fill="#06091D" stroke="#F38020" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="683.5999999999999" cy="57" r="6" fill="#F38020"/>
+      <text x="699.5999999999999" y="64" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#F6F7FB">Cloudflare Workers</text></g><g class="pil" style="animation-delay:1.4s">
+      <rect x="942.3999999999999" y="30" width="141.2" height="54" rx="27" fill="#06091D" stroke="#F6821F" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="968.3999999999999" cy="57" r="6" fill="#F6821F"/>
+      <text x="984.3999999999999" y="64" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#F6F7FB">D1 · R2</text></g><g class="pil" style="animation-delay:0.2s">
+      <rect x="95.80000000000001" y="120" width="118" height="54" rx="27" fill="#06091D" stroke="#777BB4" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="121.80000000000001" cy="147" r="6" fill="#777BB4"/>
+      <text x="137.8" y="154" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#F6F7FB">PHP 8</text></g><g class="pil" style="animation-delay:0.55s">
+      <rect x="229.8" y="120" width="141.2" height="54" rx="27" fill="#06091D" stroke="#E2E8F0" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="255.8" cy="147" r="6" fill="#E2E8F0"/>
+      <text x="271.8" y="154" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#F6F7FB">Symfony</text></g><g class="pil" style="animation-delay:0.9s">
+      <rect x="387" y="120" width="141.2" height="54" rx="27" fill="#06091D" stroke="#5FA04E" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="413" cy="147" r="6" fill="#5FA04E"/>
+      <text x="429" y="154" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#F6F7FB">Node.js</text></g><g class="pil" style="animation-delay:1.25s">
+      <rect x="544.2" y="120" width="176" height="54" rx="27" fill="#06091D" stroke="#2EAD33" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="570.2" cy="147" r="6" fill="#2EAD33"/>
+      <text x="586.2" y="154" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#F6F7FB">Playwright</text></g><g class="pil" style="animation-delay:1.6s">
+      <rect x="736.2" y="120" width="222.4" height="54" rx="27" fill="#06091D" stroke="#2088FF" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="762.2" cy="147" r="6" fill="#2088FF"/>
+      <text x="778.2" y="154" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#F6F7FB">GitHub Actions</text></g><g class="pil" style="animation-delay:1.95s">
+      <rect x="974.6" y="120" width="129.6" height="54" rx="27" fill="#06091D" stroke="#FCC72B" stroke-opacity=".55" stroke-width="1.5"/>
+      <circle cx="1000.6" cy="147" r="6" fill="#FCC72B"/>
+      <text x="1016.6" y="154" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#F6F7FB">Vitest</text></g>
+</svg>

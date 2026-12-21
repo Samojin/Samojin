@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Terminal showing who I am, my stack and my rules">
+<style>.knipper{animation:k 1s steps(1) infinite}@keyframes k{50%{visibility:hidden}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="1199" height="329" rx="18" fill="#101425" stroke="#8399FA" stroke-opacity=".2"/>
+<path d="M18 .5h1164a17.5 17.5 0 0 1 17.5 17.5V44H.5V18A17.5 17.5 0 0 1 18 .5z" fill="#06091D"/>
+<circle cx="30" cy="23" r="7" fill="#FF5F57"/><circle cx="54" cy="23" r="7" fill="#FEBC2E"/><circle cx="78" cy="23" r="7" fill="#28C840"/>
+<text x="600" y="28" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#9AA3C7">samojin@hupsite — zsh — 120×24</text>
+<text x="48" y="100" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#FF8A80" opacity="0">samojin@hupsite<tspan fill="#9AA3C7">:</tspan><tspan fill="#8399FA">~</tspan><tspan fill="#9AA3C7">$</tspan>
+        <animate attributeName="opacity" dur="22s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0182;0.9818"/></text>
+  <clipPath id="c0"><rect x="278" y="81" height="30.400000000000002" width="0">
+    <animate attributeName="width" dur="22s" repeatCount="indefinite" calcMode="discrete" values="0;0;11.45;22.9;34.349999999999994;45.8;57.25;108.69999999999999;0;0" keyTimes="0;0.0318;0.035;0.0382;0.0414;0.0445;0.0477;0.0509;0.9818;1"/>
+  </rect></clipPath>
+  <text x="278" y="100" clip-path="url(#c0)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#F6F7FB">whoami</text>
+  <text x="48" y="134" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#E2DCFF" opacity="0">Samojin, web developer at Hupsite
+        <animate attributeName="opacity" dur="22s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0668;0.9818"/></text><text x="48" y="168" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#FF8A80" opacity="0">samojin@hupsite<tspan fill="#9AA3C7">:</tspan><tspan fill="#8399FA">~</tspan><tspan fill="#9AA3C7">$</tspan>
+        <animate attributeName="opacity" dur="22s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.0941;0.9818"/></text>
+  <clipPath id="c2"><rect x="278" y="149" height="30.400000000000002" width="0">
+    <animate attributeName="width" dur="22s" repeatCount="indefinite" calcMode="discrete" values="0;0;11.45;22.9;34.349999999999994;45.8;57.25;68.69999999999999;80.14999999999999;91.6;103.05;114.5;125.94999999999999;137.39999999999998;188.85;0;0" keyTimes="0;0.1077;0.1109;0.1141;0.1173;0.1205;0.1236;0.1268;0.13;0.1332;0.1364;0.1395;0.1427;0.1459;0.1491;0.9818;1"/>
+  </rect></clipPath>
+  <text x="278" y="168" clip-path="url(#c2)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#F6F7FB">cat stack.txt</text>
+  <text x="48" y="202" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#E2DCFF" opacity="0">Astro · TypeScript · Tailwind · Cloudflare Workers · D1 · R2 · PHP/Symfony
+        <animate attributeName="opacity" dur="22s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.165;0.9818"/></text><text x="48" y="236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#FF8A80" opacity="0">samojin@hupsite<tspan fill="#9AA3C7">:</tspan><tspan fill="#8399FA">~</tspan><tspan fill="#9AA3C7">$</tspan>
+        <animate attributeName="opacity" dur="22s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1923;0.9818"/></text>
+  <clipPath id="c4"><rect x="278" y="217" height="30.400000000000002" width="0">
+    <animate attributeName="width" dur="22s" repeatCount="indefinite" calcMode="discrete" values="0;0;11.45;22.9;34.349999999999994;45.8;57.25;68.69999999999999;80.14999999999999;91.6;103.05;114.5;125.94999999999999;137.39999999999998;188.85;0;0" keyTimes="0;0.2059;0.2091;0.2123;0.2155;0.2186;0.2218;0.225;0.2282;0.2314;0.2345;0.2377;0.2409;0.2441;0.2473;0.9818;1"/>
+  </rect></clipPath>
+  <text x="278" y="236" clip-path="url(#c4)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#F6F7FB">cat rules.txt</text>
+  <text x="48" y="270" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#E2DCFF" opacity="0">strict CSP · WCAG 2.2 AA · no third-party scripts · no secrets in git
+        <animate attributeName="opacity" dur="22s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2632;0.9818"/></text><text x="48" y="304" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#FF8A80" opacity="0">samojin@hupsite<tspan fill="#9AA3C7">:</tspan><tspan fill="#8399FA">~</tspan><tspan fill="#9AA3C7">$</tspan>
+    <animate attributeName="opacity" dur="22s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2905;0.9818"/></text>
+  <rect class="knipper" x="278" y="288" width="11" height="20" fill="#FF8A80" opacity="0">
+    <animate attributeName="opacity" dur="22s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.2905;0.9818"/></rect>
+</svg>
